@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    background-color: rgb(255, 232, 201);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+a { 
+    text-decoration: none;
+}
+img {
+    max-width: 100%;
+}
+.wrapper h1{
+font-size: 70px;
+text-align: center;
+color: rgb(0, 39, 23);
+}
+.wrapper .input-box{
+    margin-top: 15px;
+    margin-bottom: 15px;
+   width: 100%;
+height: 40px;
+}
+.input-box input {
+    padding-left: 15px;
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 10px;
+}
+.wrapper .remember {
+display: flex;
+align-items: center;
+justify-content: space-between;
+font-size: 12px;
+}
+.remember a{
+    color: rgb(0, 77, 51);
+}
+.remember a:hover{
+    color: rgb(0, 0, 0);
+}
+.wrapper button{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background: rgb(0, 73, 49);
+    border-radius: 15px;
+    border-style: none;
+    font-size: 20px;
+    height: 40px;
+    width: 100%;
+    cursor: pointer;
+}
+.wrapper button:hover{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background: rgb(255, 255, 255);
+    border-color: rgb(0, 63, 26);
+    border-radius: 15px;
+    border-style: none;
+    font-size: 20px;
+    height: 40px;
+    width: 100%;
+}
+.wrapper .btn {
+color: azure;
+}
+.wrapper .btn:hover {
+color: rgb(0, 0, 0);
+}
+.registr-link a {
+    color: rgb(0, 78, 46);
+}
